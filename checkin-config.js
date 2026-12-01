@@ -1,2 +1,2 @@
 // Replace the text between the quotes with your deployed web app URL ending in /exec.
-window.checkinEndpoint = 'PASTE_WEB_APP_URL_HERE';
+window.checkinEndpoint = 'https://script.google.com/macros/s/AKfycby06-Pv8tPuNRCwhZWqCzbPCBamoyshZpNcUkhtjkkq74_M3LeReEL_DwdHVJbGxi9ZkA/exec';
